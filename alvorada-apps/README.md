@@ -100,7 +100,7 @@ O sistema é compacto com mouse e confortável no toque, sem duas bibliotecas.
 - **Hover só com mouse:** todo estado de hover está dentro de `@media (hover: hover)`, para não "grudar" depois de um toque. Nada depende de hover para funcionar: o toast também pausa no foco e sob o dedo.
 - **Breakpoints da largura do app** (`.av-app`, por container queries): abaixo de `bp-m` (768px), a barra lateral vira gaveta, aparece a `TopBar` e o conteúdo usa 16px de margem; abaixo de `bp-s` (640px), tabelas `av-tabela--responsiva` viram lista e a barra de status fica só com o chip, a conexão e a hora. `bp-l` (1024px) marca o layout completo.
 - **No HTML do app:** `<meta name="viewport" content="width=device-width, initial-scale=1">`, sem bloquear o zoom (o de app instalado está em `guias/app-de-celular.md`). Para o eco do botão afundar no iOS, registre uma vez `document.addEventListener("touchstart", function(){}, {passive:true})`.
-- **Navegação no celular:** até cinco destinos de uso diário, `TabBar`, com uma pilha de telas por aba. Mais que isso, `TopBar` com gaveta.
+- **Navegação no celular:** até cinco destinos de uso diário, `TabBar`, com uma pilha de telas por aba. Uma sexta aba, só para um recurso opcional que a pessoa liga. Mais que isso, `TopBar` com gaveta.
 - Toques não têm duplo clique nem gesto escondido: toda ação de deslizar (fechar gaveta, dispensar toast) também tem um botão ou um toque simples.
 
 ## Elevação e foco
@@ -156,5 +156,7 @@ O único JavaScript é `components/bundle.js`, que mede os blocos do carregament
 Derivado do sistema **Alvorada** (v4) para uso em aplicações. Mantém os nomes de token onde o papel é o mesmo (`fundo`, `superficie`, `linha`, `texto`, `acento`, `sinal`) e troca `marca` por `primaria`, já que nos apps o púrpura é ação, não grafismo.
 
 ## Versão
+
+**6.1, de 02/01/2027.** A `TabBar` aceita uma sexta aba, de um recurso opcional, e ela some com ele desligado. Só mudou texto: nenhum token, classe ou exemplo.
 
 **6, de 01/01/2027.** Traz o que foi provado no Gymmyo, o primeiro app de celular feito com o sistema: `TabBar`, `Sheet`, `Segmented`, `Filter`, `Media`, a varredura na tela inteira, os tokens de tempo e de camada, e os guias. Nenhum token da versão 5 mudou de nome ou de valor. No carregamento, `av-esqueleto` passou de `superficie-hover` para `linha`, porque sumia dentro de um card.
