@@ -1,0 +1,12 @@
+<!-- @dsCard group="Navegação" height=87 -->
+<!doctype html><html lang="pt-BR"><body style="margin:0;background:var(--fundo)">
+<div class="av" style="background:var(--fundo);padding:24px">
+  <div class="av-abas" role="tablist">
+    <button class="av-aba" role="tab" aria-selected="true"><span class="av-indice">01</span>Resumo</button>
+    <button class="av-aba" role="tab" aria-selected="false"><span class="av-indice">02</span>Exames</button>
+    <button class="av-aba" role="tab" aria-selected="false"><span class="av-indice">03</span>Visitas</button>
+    <button class="av-aba" role="tab" aria-selected="false"><span class="av-indice">04</span>Histórico</button>
+  </div>
+</div>
+<script>document.querySelectorAll('.av-aba').forEach(function(b){b.addEventListener('click',function(){document.querySelectorAll('.av-aba').forEach(function(x){x.setAttribute('aria-selected',String(x===b))})})});</script>
+</body></html>

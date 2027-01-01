@@ -1,0 +1,10 @@
+<!-- @dsCard group="Formulários" height=356 -->
+<!doctype html><html lang="pt-BR"><body style="margin:0;background:var(--fundo)">
+<form class="av" onsubmit="return false" style="background:var(--fundo);padding:24px;display:grid;grid-template-columns:1fr 1fr;gap:16px 20px;max-width:640px">
+  <div class="av-campo"><label class="av-campo__rotulo" for="f1">Nome completo</label><input class="av-entrada" id="f1" placeholder="Como no documento"><span class="av-campo__ajuda">Usado nos relatórios.</span></div>
+  <div class="av-campo"><label class="av-campo__rotulo" for="f2">Unidade</label><select class="av-entrada" id="f2"><option>UBS Centro</option><option>UBS Norte</option></select></div>
+  <div class="av-campo"><label class="av-campo__rotulo" for="f3">Identificador</label><input class="av-entrada av-entrada--mono" id="f3" value="00482-A"></div>
+  <div class="av-campo"><label class="av-campo__rotulo" for="f4">E-mail</label><input class="av-entrada" id="f4" value="nome@exemplo" aria-invalid="true" aria-describedby="f4e"><span class="av-campo__erro" id="f4e"><svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="8" cy="8" r="6.5"/><path d="M8 4.5v4M8 11v.5"/></svg>Informe um e-mail válido.</span></div>
+  <div class="av-campo" style="grid-column:1/-1"><label class="av-campo__rotulo" for="f5">Observações</label><textarea class="av-entrada" id="f5" placeholder="Opcional"></textarea></div>
+</form>
+</body></html>

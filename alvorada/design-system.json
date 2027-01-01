@@ -1,0 +1,208 @@
+{
+  "v": 3,
+  "layout": "files",
+  "createdOnFiles": {
+    "v": 1,
+    "at": "2026-12-05T19:53:06Z"
+  },
+  "title": "Alvorada",
+  "namespace": "Alvorada",
+  "libraries": [
+    {
+      "name": "three",
+      "version": "0.160.0",
+      "global": "THREE",
+      "file": "components/lib/three.min.js"
+    }
+  ],
+  "sections": {},
+  "groups": [
+    "Logos",
+    "Arquivo",
+    "Monolito"
+  ],
+  "assetGroups": {
+    "Logos": {
+      "name": "Logos",
+      "tile": "l",
+      "order": [
+        "assinatura-linha-escuro.svg",
+        "assinatura-linha-claro.svg",
+        "assinatura-empilhada-escuro.svg",
+        "assinatura-empilhada-claro.svg",
+        "jp-escuro.svg",
+        "jp-claro.svg",
+        "marca-escuro.svg",
+        "marca-claro.svg",
+        "favicon.svg",
+        "singularidade-escuro.svg",
+        "singularidade-claro.svg"
+      ],
+      "files": {
+        "marca-escuro.svg": {
+          "name": "marca-escuro.svg",
+          "blob": "9c1db08f50f7b111c0545c932080efea",
+          "size": 711,
+          "type": "image/svg+xml"
+        },
+        "marca-claro.svg": {
+          "name": "marca-claro.svg",
+          "blob": "d67c9b3b7863b4cf051b67c29b738c73",
+          "size": 711,
+          "type": "image/svg+xml"
+        },
+        "favicon.svg": {
+          "name": "favicon.svg",
+          "blob": "ff471b19f82a6fcde84b0a81ff134a2c",
+          "size": 484,
+          "type": "image/svg+xml"
+        },
+        "singularidade-escuro.svg": {
+          "name": "singularidade-escuro.svg",
+          "blob": "b29ac9c28407e8dc9dcb13574a18922d",
+          "size": 1350,
+          "type": "image/svg+xml"
+        },
+        "singularidade-claro.svg": {
+          "name": "singularidade-claro.svg",
+          "blob": "50233ac10574b4b65ccf1321408b211c",
+          "size": 1348,
+          "type": "image/svg+xml"
+        },
+        "assinatura-linha-escuro.svg": {
+          "name": "assinatura-linha-escuro.svg",
+          "blob": "c684d3600e97fc23847d1f2fcfe6c009",
+          "size": 8136,
+          "type": "image/svg+xml"
+        },
+        "assinatura-linha-claro.svg": {
+          "name": "assinatura-linha-claro.svg",
+          "blob": "7e3e9e653b93b651a2a7572b1f9a3c07",
+          "size": 8136,
+          "type": "image/svg+xml"
+        },
+        "assinatura-empilhada-escuro.svg": {
+          "name": "assinatura-empilhada-escuro.svg",
+          "blob": "5f21d721afbdfd722a88c76651f5a898",
+          "size": 8063,
+          "type": "image/svg+xml"
+        },
+        "assinatura-empilhada-claro.svg": {
+          "name": "assinatura-empilhada-claro.svg",
+          "blob": "84c3744ce18bd8abceb6ce18983674eb",
+          "size": 8063,
+          "type": "image/svg+xml"
+        },
+        "jp-escuro.svg": {
+          "name": "jp-escuro.svg",
+          "blob": "51262bf091a889f67e25b94cf992a117",
+          "size": 1374,
+          "type": "image/svg+xml"
+        },
+        "jp-claro.svg": {
+          "name": "jp-claro.svg",
+          "blob": "6f898871ca4cfe758e42180f4abee829",
+          "size": 1374,
+          "type": "image/svg+xml"
+        }
+      }
+    },
+    "Monolito": {
+      "name": "Monolito",
+      "tile": "s",
+      "order": [
+        "monolito.svg",
+        "monolito-transparente.svg",
+        "monolito-favicon.svg"
+      ],
+      "files": {
+        "monolito.svg": {
+          "name": "monolito.svg",
+          "blob": "13ea2f1eb3292541c8ed6af66e985084",
+          "size": 559,
+          "type": "image/svg+xml"
+        },
+        "monolito-transparente.svg": {
+          "name": "monolito-transparente.svg",
+          "blob": "3621d74fc78edaac4a0649a7e79c0360",
+          "size": 330,
+          "type": "image/svg+xml"
+        },
+        "monolito-favicon.svg": {
+          "name": "monolito-favicon.svg",
+          "blob": "73ae70707359c928f10619bcdb821cca",
+          "size": 332,
+          "type": "image/svg+xml"
+        }
+      }
+    },
+    "Arquivo": {
+      "name": "Arquivo",
+      "tile": "s",
+      "order": [
+        "sol-disco-escuro.svg",
+        "sol-disco-claro.svg",
+        "sol-disco-assinatura-escuro.svg",
+        "sol-disco-assinatura-claro.svg",
+        "sol-disco-favicon.svg",
+        "jpg-assinatura-escuro.svg",
+        "jpg-assinatura-claro.svg"
+      ],
+      "files": {
+        "sol-disco-escuro.svg": {
+          "name": "sol-disco-escuro.svg",
+          "blob": "06ac136b7516fc7a7501457f1e478f16",
+          "size": 847,
+          "type": "image/svg+xml"
+        },
+        "sol-disco-claro.svg": {
+          "name": "sol-disco-claro.svg",
+          "blob": "55778dfc881bb61542bb786c97cfaa9d",
+          "size": 847,
+          "type": "image/svg+xml"
+        },
+        "sol-disco-assinatura-escuro.svg": {
+          "name": "sol-disco-assinatura-escuro.svg",
+          "blob": "4b4b5dc40c36a389ad30e66e9c0bbde4",
+          "size": 2094,
+          "type": "image/svg+xml"
+        },
+        "sol-disco-assinatura-claro.svg": {
+          "name": "sol-disco-assinatura-claro.svg",
+          "blob": "88a2800ab1d218347b6e72823d23757b",
+          "size": 2094,
+          "type": "image/svg+xml"
+        },
+        "sol-disco-favicon.svg": {
+          "name": "sol-disco-favicon.svg",
+          "blob": "8ae2906cd23acf83ba4e1098e21a3767",
+          "size": 587,
+          "type": "image/svg+xml"
+        },
+        "jpg-assinatura-escuro.svg": {
+          "name": "jpg-assinatura-escuro.svg",
+          "blob": "c7123da390e544b3cdca2379ce9fb490",
+          "size": 1935,
+          "type": "image/svg+xml"
+        },
+        "jpg-assinatura-claro.svg": {
+          "name": "jpg-assinatura-claro.svg",
+          "blob": "c9d924692f89ee8aaf55803e80ea0e51",
+          "size": 1935,
+          "type": "image/svg+xml"
+        }
+      }
+    }
+  },
+  "blobs": {},
+  "docs": {
+    "readme": "project/README.md",
+    "sections": []
+  },
+  "lastChange": {
+    "by": "João Pedro Gonçalves",
+    "at": "2026-12-08T13:40:00Z",
+    "via": "claude.ai",
+    "note": "Sombras: eco, eco-forte, aura, brilho-sinal e foco"
+  }
+}

@@ -1,0 +1,20 @@
+<!-- @dsCard group="Fundamentos" height=300 subtitle="Colchetes com o canto carmesim: hover cresce, ação fecha o perímetro" -->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Funnel+Display:wght@700&family=Geist+Mono:wght@400&display=swap">
+<div style="background:var(--fundo);padding:24px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;font-family:var(--font-mono)">
+  <div style="display:flex;flex-direction:column;gap:10px">
+    <div class="alv-borda" style="height:110px;background-color:var(--superficie)"></div>
+    <div style="font-size:11px;letter-spacing:.12em;color:var(--acento)">REPOUSO</div>
+    <div style="font-size:12px;line-height:1.6;color:var(--texto-3)">Trilho fino, três colchetes em acento e o inferior direito em sinal.</div>
+  </div>
+  <div style="display:flex;flex-direction:column;gap:10px">
+    <div class="alv-borda" tabindex="0" style="height:110px;background-color:var(--superficie);outline:none;cursor:pointer"></div>
+    <div style="font-size:11px;letter-spacing:.12em;color:var(--acento)">HOVER · FOCO</div>
+    <div style="font-size:12px;line-height:1.6;color:var(--texto-3)">O carmesim cresce pela base e pela direita até os colchetes vizinhos, sem cobri-los.</div>
+  </div>
+  <div style="display:flex;flex-direction:column;gap:10px">
+    <div class="alv-borda" data-borda="selecao" role="button" tabindex="0" aria-pressed="false" style="height:110px;background-color:var(--superficie);outline:none;cursor:pointer"></div>
+    <div style="font-size:11px;letter-spacing:.12em;color:var(--acento)">AÇÃO · CLIQUE</div>
+    <div style="font-size:12px;line-height:1.6;color:var(--texto-3)">O superior esquerdo vira sinal e percorre o perímetro todo, em paralelo ao hover.</div>
+  </div>
+</div>
+<script>window.Alvorada.Borda.aplicar(document);</script>

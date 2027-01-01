@@ -1,0 +1,7 @@
+<!-- @dsCard group="Formulários" height=112 -->
+<!doctype html><html lang="pt-BR"><body style="margin:0;background:var(--fundo)">
+<div class="av" style="background:var(--fundo);padding:24px;max-width:520px">
+  <div class="av-filtros" role="group" aria-label="Filtrar por músculo"><button class="av-filtro" aria-pressed="true">Peito</button><button class="av-filtro" aria-pressed="false">Costas</button><button class="av-filtro" aria-pressed="true">Ombros</button><button class="av-filtro" aria-pressed="false">Pernas</button><button class="av-filtro" aria-pressed="false">Bíceps</button><button class="av-filtro" aria-pressed="false">Tríceps</button></div>
+  <p class="legenda" style="color:var(--texto-3);margin:8px 0 0">48 exercícios</p>
+</div><script>document.querySelectorAll('.av-filtro').forEach(function(b){b.addEventListener('click',function(){b.setAttribute('aria-pressed',String(b.getAttribute('aria-pressed')!=='true'))})});</script>
+</body></html>

@@ -1,0 +1,116 @@
+/* Alvorada Apps — generated from tokens.json */
+
+:root, [data-theme="escuro"] {
+  color-scheme: dark;
+  --fundo: #0E0E12;
+  --superficie: #16161C;
+  --superficie-baixa: #121217;
+  --superficie-hover: #1E1E26;
+  --linha: #2A2A33;
+  --linha-forte: #686775;
+  --texto: #ECECF1;
+  --texto-2: #B5B4C2;
+  --texto-3: #8E8D9C;
+  --primaria: #7058D6;
+  --primaria-hover: #5F47C4;
+  --sobre-primaria: #FFFFFF;
+  --primaria-eco: #2E2463;
+  --acento: #A596F2;
+  --primaria-suave: #231E3B;
+  --primaria-borda: #3D3566;
+  --sinal: #F23D5C;
+  --perigo: #F07186;
+  --perigo-hover: #F48C9D;
+  --sobre-perigo: #1A0A0E;
+  --perigo-suave: #36161E;
+  --aviso: #E8B04B;
+  --aviso-suave: #30250E;
+  --sombra-nenhuma: none;
+  --eco: 0 0 0 1px #454552, 3px 3px 0 0 #050507;
+  --eco-forte: 0 0 0 1px #454552, 6px 6px 0 0 #050507;
+  --foco: 0 0 0 2px #16161C, 0 0 0 4px #A596F2;
+}
+
+[data-theme="claro"] {
+  color-scheme: light;
+  --fundo: #F7F7F9;
+  --superficie: #FFFFFF;
+  --superficie-baixa: #F1F1F5;
+  --superficie-hover: #EDEDF2;
+  --linha: #E3E3EA;
+  --linha-forte: #8F8E9C;
+  --texto: #16151C;
+  --texto-2: #464553;
+  --texto-3: #6B6A7A;
+  --primaria: #5E44C2;
+  --primaria-hover: #4D35A8;
+  --sobre-primaria: #FFFFFF;
+  --primaria-eco: #3A2B8A;
+  --acento: #5E44C2;
+  --primaria-suave: #EEEBFA;
+  --primaria-borda: #CFC6F0;
+  --sinal: #CC1A40;
+  --perigo: #B4233F;
+  --perigo-hover: #961C33;
+  --sobre-perigo: #FFFFFF;
+  --perigo-suave: #FBEDF0;
+  --aviso: #8A5A00;
+  --aviso-suave: #FBF3E2;
+  --sombra-nenhuma: none;
+  --eco: 0 0 0 1px #C4C4CF, 3px 3px 0 0 #E3E3EA;
+  --eco-forte: 0 0 0 1px #C4C4CF, 6px 6px 0 0 #E3E3EA;
+  --foco: 0 0 0 2px #FFFFFF, 0 0 0 4px #5E44C2;
+}
+
+:root {
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 48px;
+  --space-8: 64px;
+  --radius-0: 0;
+  --radius-1: 2px;
+  --radius-2: 4px;
+  --radius-sol: 50%;
+  --controle-p: 28px;
+  --controle: 36px;
+  --controle-g: 44px;
+  --alvo-toque: 44px;
+  --barra-abas: 64px;
+  --bp-s: 640px;
+  --bp-m: 768px;
+  --bp-l: 1024px;
+  --tempo-tecla: 80ms;
+  --tempo-estado: 150ms;
+  --tempo-entrada: 180ms;
+  --tempo-tela: 450ms;
+  --tempo-varredura: 1800ms;
+  --espera-esqueleto: 150ms;
+  --mola: cubic-bezier(0.22, 1, 0.36, 1);
+  --camada-pilha: 2;
+  --camada-presa: 20;
+  --camada-barra: 30;
+  --camada-folha: 50;
+  --camada-aviso: 60;
+  --camada-tudo: 100;
+  --font-sans: Geologica, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-mono: "Geist Mono", ui-monospace, "SF Mono", monospace;
+  --font-display: "Funnel Display", Geologica, system-ui, sans-serif;
+}
+
+/* Estilos de texto */
+.titulo-pagina { font-family: var(--font-sans); font-size: 24px; line-height: 32px; font-weight: 600; letter-spacing: -0.015em; }
+.titulo-secao { font-family: var(--font-sans); font-size: 18px; line-height: 26px; font-weight: 600; letter-spacing: -0.01em; }
+.titulo-card { font-family: var(--font-sans); font-size: 15px; line-height: 22px; font-weight: 600; }
+.corpo { font-family: var(--font-sans); font-size: 14px; line-height: 20px; font-weight: 400; }
+.corpo-l { font-family: var(--font-sans); font-size: 16px; line-height: 24px; font-weight: 400; }
+.rotulo { font-family: var(--font-sans); font-size: 13px; line-height: 18px; font-weight: 500; }
+.legenda { font-family: var(--font-sans); font-size: 12px; line-height: 16px; font-weight: 400; }
+.sobretitulo { font-family: var(--font-sans); font-size: 11px; line-height: 16px; font-weight: 500; letter-spacing: 0.08em; text-transform: uppercase; }
+.numero { font-family: var(--font-sans); font-size: 28px; line-height: 34px; font-weight: 600; letter-spacing: -0.02em; font-variant-numeric: tabular-nums; }
+.dado { font-family: var(--font-mono); font-size: 13px; line-height: 20px; font-weight: 400; }
+.codigo { font-family: var(--font-mono); font-size: 13px; line-height: 20px; font-weight: 400; }
+.nome-produto { font-family: var(--font-display); font-size: 18px; line-height: 24px; font-weight: 800; letter-spacing: -0.02em; }
