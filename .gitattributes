@@ -1,0 +1,3 @@
+# Preserva os bytes: os arquivos são conferidos por hash com o artefato
+* -text
+*.min.js linguist-vendored

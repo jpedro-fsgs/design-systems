@@ -1,0 +1,17 @@
+<!-- @dsCard group="Apps" height=250 subtitle="Formulário de app em Geist, a fonte mais legível do sistema" -->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Funnel+Display:wght@700;800&family=Geist:wght@400;500;600&family=Geist+Mono:wght@300;400;600&display=swap">
+<form style="background:var(--fundo);padding:24px;display:flex;flex-direction:column;gap:16px;max-width:420px;font-family:var(--font-sans)" onsubmit="return false">
+  <div style="display:flex;flex-direction:column;gap:6px">
+    <label for="srv" style="font-size:13px;font-weight:500;color:var(--texto)">Rótulo do campo</label>
+    <span class="alv-borda alv-borda--p" data-borda="foco" style="display:block;background-color:var(--superficie)"><input id="srv" value="exemplo.local:8080" style="display:block;width:100%;box-sizing:border-box;font-family:var(--font-mono);font-size:14px;color:var(--texto);background:transparent;border:none;padding:12px 13px;outline:none"></span>
+    <span style="font-size:14px;line-height:1.55;color:var(--texto-3)">Texto de ajuda que explica o que preencher.</span>
+  </div>
+  <div style="display:flex;align-items:center;gap:10px;font-size:14px;color:var(--texto-2)">
+    <span aria-hidden="true" style="width:8px;height:8px;border-radius:50%;background:var(--sinal)"></span>Ativo · mensagem de status
+  </div>
+  <div style="display:flex;gap:10px;align-items:center">
+    <span class="alv-borda alv-borda--p" data-borda="acao" style="padding:3px;display:inline-block"><button type="submit" style="display:block;font-family:var(--font-sans);font-size:14px;font-weight:500;background:var(--marca);color:var(--sobre-marca);border:none;padding:11px 18px;cursor:pointer">Ação principal</button></span>
+    <button type="button" class="alv-borda alv-borda--p" data-borda="acao" style="font-family:var(--font-sans);font-size:14px;font-weight:500;color:var(--texto);background-color:transparent;border:none;padding:14px 18px;cursor:pointer;outline:none">Ação secundária</button>
+  </div>
+</form>
+<script>window.Alvorada.Borda.aplicar(document);</script>

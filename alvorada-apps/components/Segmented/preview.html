@@ -1,0 +1,7 @@
+<!-- @dsCard group="Formulários" height=150 -->
+<!doctype html><html lang="pt-BR"><body style="margin:0;background:var(--fundo)">
+<div class="av" style="background:var(--fundo);padding:24px;display:grid;gap:24px;max-width:440px">
+  <div class="av-abas av-abas--iguais" role="radiogroup" aria-label="Visão"><button class="av-aba" role="radio" aria-checked="true">Conversa</button><button class="av-aba" role="radio" aria-checked="false">Agentes</button></div>
+  <div class="av-abas" role="radiogroup" aria-label="Ordem"><button class="av-aba" role="radio" aria-checked="true">Populares</button><button class="av-aba" role="radio" aria-checked="false">A–Z</button><button class="av-aba" role="radio" aria-checked="false">Recentes</button></div>
+</div><script>document.querySelectorAll('[role=radiogroup]').forEach(function(g){var o=[].slice.call(g.querySelectorAll('[role=radio]'));function ir(x,f){o.forEach(function(b){b.setAttribute('aria-checked',String(b===x));b.tabIndex=b===x?0:-1});if(f)x.focus()}o.forEach(function(b,i){b.tabIndex=b.getAttribute('aria-checked')==='true'?0:-1;b.addEventListener('click',function(){ir(b)});b.addEventListener('keydown',function(e){var d=e.key==='ArrowRight'?1:e.key==='ArrowLeft'?-1:0;if(d)ir(o[(i+d+o.length)%o.length],true)})})});</script>
+</body></html>
