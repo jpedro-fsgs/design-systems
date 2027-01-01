@@ -11,7 +11,7 @@ Este repositório é a fonte de verdade. Os artefatos "Design System" no Claude 
 ## Mudar um sistema
 
 - Mude aqui primeiro, nunca só no artefato.
-- `tokens.json` manda. Ao mudar um token, atualize junto `tokens.css` (onde existe) e os trechos dos READMEs que citam o valor antigo.
+- `tokens.json` manda. Ao mudar um token, rode `python3 scripts/gerar_tokens_css.py` para refazer `tokens.css` (nunca o edite à mão; `--conferir` só verifica) e atualize os trechos dos READMEs que citam o valor antigo.
 - Os cinco logos de `alvorada-apps/assets/Logos/` são cópias idênticas dos de `alvorada/assets/Logos/`. Mude os dois.
 - `alvorada/components/lib/three.min.js` é o three.js 0.160.0 do npm, sem alteração. Não edite.
 

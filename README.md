@@ -15,7 +15,7 @@ Os links dos artefatos só abrem para quem tem acesso a eles.
 |---|---|
 | `README.md` | Princípios, cor, tipografia, marca, voz e regras de uso |
 | `tokens.json` | Os tokens: cores por tema, tipografia, espaço, raios, sombras |
-| `tokens.css` | Variáveis CSS geradas de `tokens.json` (só no Alvorada Apps) |
+| `tokens.css` | Variáveis CSS geradas de `tokens.json` por `scripts/gerar_tokens_css.py`; não edite à mão |
 | `components/<Nome>/` | Regras (`README.md`) e prévia (`preview.html`) de cada componente |
 | `components/bundle.css`, `bundle.js` | Código dos componentes |
 | `assets/<Grupo>/` | Logos e marcas em SVG |
